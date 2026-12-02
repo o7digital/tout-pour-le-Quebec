@@ -15,3 +15,27 @@
 .trip-info p{min-height:54px}.trip-info .eyebrow{letter-spacing:.06em;min-height:36px}
 @media(max-width:1180px) and (min-width:951px){.desktop-nav{gap:15px;font-size:13px}.header-actions{gap:14px}.nav-cta{font-size:13px}}
 @media(max-width:680px){.finder{grid-template-columns:1fr;gap:0;padding:10px 20px 20px}.filter,.filter:nth-of-type(3){padding:12px 0;border:0;border-bottom:1px solid var(--line)}.filter select{font-size:16px}.finder .button{margin-top:18px;font-size:14px}.filter label{font-size:12px}.trip-info .eyebrow{min-height:0}.trip-info p{min-height:0}.promise>div{font-size:12px}.hero-content p{font-size:16px}.hero-caption small{max-width:200px}.trip-meta{font-size:12px}.footer-bottom{font-size:12px}.footer-bottom>span{width:100%}.credits{font-size:12px;margin:0}.footer-main>div p{font-size:12px}.end-section{height:560px}.end-content{padding-top:85px}.plan-fields{grid-template-columns:1fr}.plan-fields select,.plan-fields textarea{font-size:16px}.languages{gap:12px}}
+
+/* Services and journey preferences. */
+.services-section{background:#edf0e8}
+.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.service-card{display:flex;flex-direction:column;align-items:flex-start;padding:32px;background:var(--paper);border:1px solid #d7dfd2;min-width:0}
+.service-icon{color:var(--forest);margin-bottom:25px}
+.service-icon svg{display:block;width:34px;height:34px}
+.service-card h3{font-family:var(--serif);font-size:34px;font-weight:400;line-height:1.12;letter-spacing:-.02em;min-height:2.24em}
+.service-card p{font-size:16px;line-height:1.8;color:var(--muted);margin:16px 0 25px}
+.service-card .underlined{margin-top:auto;white-space:normal}
+.services-bottom{display:flex;align-items:center;justify-content:space-between;gap:40px;margin-top:35px}
+.services-bottom p{max-width:640px;font-size:14px;line-height:1.8;color:var(--muted)}
+.services-bottom .button{white-space:normal;text-align:center;flex-shrink:0}
+.plan-activities{border:0;padding:0;margin:0;min-width:0}
+.plan-activities legend{padding:0;font-size:14px;font-weight:500}
+.plan-activities>p{font-size:12px;color:var(--muted);margin:6px 0 10px}
+.activity-options{display:flex;flex-wrap:wrap;gap:10px}
+.plan-fields .activity-option{display:flex;align-items:center;gap:10px;min-height:46px;padding:10px 12px;border:1px solid #cfd8cc;background:#fff;font-size:14px;line-height:1.5;cursor:pointer;max-width:100%}
+.activity-option:has(input:checked){border-color:var(--forest);background:#edf0e8}
+.activity-option input{width:18px;height:18px;margin:0;accent-color:var(--forest);flex-shrink:0;cursor:pointer}
+.activity-option input:focus-visible{outline:3px solid #b0a76b;outline-offset:3px}
+@media(max-width:1100px){.desktop-nav{display:none}.menu-button{display:block}}
+@media(max-width:950px){.services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.service-card{padding:28px}.services-bottom{gap:25px}.services-bottom p{max-width:420px}}
+@media(max-width:680px){.services-grid{grid-template-columns:1fr;gap:18px}.service-card{padding:27px}.service-icon{margin-bottom:18px}.service-card h3{font-size:32px;min-height:0}.service-card p{margin:15px 0 22px}.services-bottom{align-items:flex-start;flex-direction:column;gap:22px;margin-top:28px}.services-bottom .button{width:100%}.activity-options{flex-direction:column}.plan-fields .activity-option{font-size:16px}.plan-activities legend{font-size:14px}}

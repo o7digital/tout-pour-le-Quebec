@@ -50,6 +50,8 @@ Les métadonnées `hreflang` utilisent l’adresse du projet Vercel, définie pa
 
 ## Périmètre
 
+La section Services présente le trekking, l’escalade, les voyages avec guide, les voyages sans guide, la préparation de l’équipement et les voyages sur mesure. Chaque service ouvre le formulaire avec le choix correspondant présélectionné. Plusieurs activités peuvent être combinées ; l’accompagnement et les besoins de matériel figurent dans le récapitulatif et restent modifiables.
+
 Le formulaire produit un récapitulatif dans la page ; aucun envoi, paiement ou réservation n’est activé. Les séjours sont des exemples à personnaliser. Le ZIP n’inclut aucun secret, aucun dépôt Git ni aucun rattachement technique au compte de publication d’origine.
 
 Prévisualisation validée : https://boreal-canada-voyages.osteineur.chatgpt.site

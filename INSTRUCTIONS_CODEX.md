@@ -67,6 +67,8 @@ La base actuelle est en HTML/CSS/JavaScript statique, pas en Astro, React ou Nex
 - Résultats vides explicites et remise à zéro des filtres.
 - Trois fiches de voyages avec étapes d’itinéraire.
 - Passage d’une fiche au formulaire avec destination présélectionnée.
+- Six services en FR / ES / EN : trekking, escalade, voyage avec guide, voyage sans guide, équipement et voyage sur mesure ; accès depuis la navigation et le pied de page.
+- Présélection du service dans le formulaire, activités combinables, choix d’accompagnement et de matériel conservés dans le récapitulatif et lors de l’édition.
 - Trois onglets de saisons, avec changement de photo et de texte.
 - FAQ dépliable.
 - Formulaire d’envies avec récapitulatif local et retour à l’édition.
@@ -120,6 +122,7 @@ Le gabarit `build.cjs` utilise maintenant les URL `hreflang` du projet Vercel `h
 5. Filtre Québec : une fiche affichée ; Québec + trekking : état vide explicite ; réinitialisation : trois fiches.
 6. Fiches de voyage, sélection des saisons, FAQ et navigation mobile fonctionnent.
 7. Formulaire : récapitulatif conforme aux choix, notes traitées comme du texte, édition possible et aucune transmission réseau simulée.
+   Vérifier aussi les six boutons de services, plusieurs activités combinées, les options avec / sans guide et les besoins d’équipement.
 8. Modales : fermeture, clavier, focus et défilement corrects.
 9. Fournir le lien exact de prévisualisation et signaler les contrôles réellement effectués.
 
