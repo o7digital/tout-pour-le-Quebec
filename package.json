@@ -1,0 +1,12 @@
+{
+  "name": "boreal-canada",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mockup premium trilingue de tourisme nature au Canada",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.cjs",
+    "dev": "node build.cjs && node scripts/serve.cjs",
+    "preview": "node scripts/serve.cjs"
+  }
+}
